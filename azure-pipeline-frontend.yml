@@ -30,7 +30,7 @@ stages:
             displayName: Build and push frontend image
             inputs:
               containerRegistry: sc-acr-fastapi-orders
-              repository: $(imageRepository)
+              repository: $(imageRepo)
               command: buildAndPush
               Dockerfile: $(dockerfilePath)
               buildContext: $(Build.SourcesDirectory)/frontend
