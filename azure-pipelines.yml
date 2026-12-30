@@ -6,11 +6,7 @@ pool:
   vmImage: ubuntu-latest
 
 variables:
-  imageRepository: fastapi-orders
-  containerRegistry: acrfastapiorders73921.azurecr.io
-  containerAppName: ca-fastapi-orders
-  resourceGroup: rg-fastapi-orders
-  imageTag: $(Build.BuildId)
+- group: fastapi-orders-dev
 
 steps:
   # Build and push image to ACR
