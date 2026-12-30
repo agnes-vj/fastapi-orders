@@ -39,7 +39,7 @@ db_order = {
             }
 @app.get("/")
 def index():
-    return "Welcome"
+    return "Welcome, Vimal"
 #Path parameter
 # path with 'latest' should come before {order_no}, else latest path will match first with {order_id} and throw error as it expects int after /status
 
